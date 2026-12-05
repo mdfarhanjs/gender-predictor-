@@ -1,5 +1,5 @@
 # Gender Predictor
-
+## url = https://genderpredictor.vercel.app/
 A modern React & TypeScript web application for predicting gender from names using machine learning (Naive Bayes classification based on name morphology).
 
 Rewritten from the original Python/NLTK project by [mdfarhanjs](https://github.com/mdfarhanjs/Gender-Predictor).
